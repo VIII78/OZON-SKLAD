@@ -6,7 +6,7 @@
 }
 
 body {
-  background-color: #161a22;        /* было #1a1d24 — чуть холоднее */
+  background-color: #161a22;        
   font-family: Arial, "Helvetica Neue", sans-serif;
   color: #333333;
   line-height: 1.5;
@@ -23,7 +23,7 @@ body {
 
 
 .cv-header {
-  background-color: #2f3440;        /* было #33363b — чуть синее */
+  background-color: #2f3440;        
   color: #ffffff;
   padding: 24px 30px 28px;
 }
@@ -34,12 +34,12 @@ body {
   font-size: 16px;
   font-weight: bold;
   letter-spacing: 2px;
-  color: #dbe4f0;                   /* было #e2e8f0 — чуть холоднее */
+  color: #dbe4f0;                   
   margin-bottom: 14px;
 }
 
 .name-box {
-  border-top: 1px solid #5a6070;    /* было #63676e */
+  border-top: 1px solid #5a6070;    
   border-bottom: 1px solid #5a6070;
   padding: 14px 0;
   text-align: right;
@@ -50,7 +50,7 @@ body {
   font-weight: normal;
   text-transform: uppercase;
   letter-spacing: 2px;
-  color: #eef2f8;                   /* было #f1f5f9 */
+  color: #eef2f8;                   
 }
 
 .full-name strong {
@@ -66,7 +66,7 @@ body {
 .sidebar {
   width: 215px;
   flex-shrink: 0;
-  background-color: #5a5c63;        /* было #635f5b — холоднее */
+  background-color: #5a5c63;        
   color: #ffffff;
   padding: 28px 20px 36px;
 }
@@ -82,7 +82,7 @@ body {
   height: 146px;
   border-radius: 50%;
   object-fit: cover;
-  border: 3px solid #444851;        /* было #464340 */
+  border: 3px solid #444851;        
   background-color: #444851;
 }
 
@@ -91,9 +91,8 @@ body {
   font-weight: bold;
   text-transform: uppercase;
   letter-spacing: 1px;
-  color: #dfe3ea;                   /* было #e2e0dd */
-  border-bottom: 1px solid #757a86; /* было #7d7974 */
-  padding-bottom: 8px;
+  color: #dfe3ea;                  
+  border-bottom: 1px solid #757a86; 
   margin-bottom: 16px;
 }
 
@@ -114,7 +113,7 @@ body {
 .contact-value,
 .contact-link {
   font-size: 12.5px;
-  color: #e3e7ee;                   /* было #e6e4e1 */
+  color: #e3e7ee;                   
   line-height: 1.4;
   text-decoration: none;
   word-break: break-word;
@@ -125,7 +124,7 @@ body {
 }
 
 .contact-link:hover {
-  color: #60a5fa;                   /* было #38bdf8 — мягче синий */
+  color: #60a5fa;                   
   text-decoration: underline;
 }
 
@@ -148,15 +147,15 @@ body {
   font-weight: bold;
   text-transform: uppercase;
   letter-spacing: 1px;
-  color: #262a31;                   /* было #2b2e33 */
-  border-bottom: 1.5px solid #454a52; /* было #4b4f56 */
+  color: #262a31;                  
+  border-bottom: 1.5px solid #454a52; 
   padding-bottom: 8px;
   margin-bottom: 16px;
 }
 
 .about-text {
   font-size: 13.5px;
-  color: #3a3e46;                   /* было #3f434a */
+  color: #3a3e46;                   
   line-height: 1.65;
 }
 
@@ -167,7 +166,6 @@ body {
 
 .skills-list li {
   font-size: 13.5px;
-  color: #3a3e46;                   /* было #3f434a */
-  margin-bottom: 9px;
+  color: #3a3e46;                   
   padding-left: 4px;
 }
